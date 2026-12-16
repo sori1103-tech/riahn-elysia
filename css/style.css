@@ -651,3 +651,18 @@ html.pf-open,html.pf-open body{overflow:hidden}
 .lb-close{position:fixed;top:10px;right:12px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:32px;line-height:1;color:#fff;z-index:2}
 /* 홈 매장 사진: 원본 비율 그대로 (잘림 없음) */
 .home-about-photo.full img{aspect-ratio:auto;object-fit:contain}
+/* 시술 스타일 사진 (두빗 범계점과 같은 방식): 3:4 사진 + 시술명 + 디자이너 */
+.gallery-grid img.sty{aspect-ratio:3/4;object-position:50% 30%}
+.gallery-grid figcaption b{display:block;color:var(--ink);font-size:13.5px;font-weight:700;margin-bottom:2px}
+.gallery-grid figcaption a.by{display:table;margin-top:5px;font-size:12px;color:var(--accent-dark);text-decoration:none;border-bottom:1px solid var(--line)}
+.gallery-grid figcaption a.by:hover{color:var(--ink)}
+.card img.top,.service-intro img.top{object-position:50% 22%}
+/* 디자이너별 시술 스타일 줄: 휴대폰은 옆으로 넘기기, 넓은 화면은 바둑판 */
+.style-strip{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 8px) / 2.2);gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.style-strip figure{margin:0;scroll-snap-align:start}
+.style-strip a{display:block;overflow:hidden;background:var(--line-soft)}
+.style-strip img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 30%;transition:transform .35s}
+.style-strip a:hover img{transform:scale(1.03)}
+.style-strip figcaption{font-size:12.5px;color:var(--ink-soft);padding:8px 2px 4px}
+@media(min-width:720px){.style-strip{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible;padding-bottom:0}}
+@media(min-width:960px){.style-strip{grid-template-columns:repeat(5,1fr)}}

@@ -41,6 +41,6 @@
   document.querySelectorAll('a[href]').forEach(function(a){
     var h = a.getAttribute('href');
     if(/^[a-z]+:/i.test(h) || h.charAt(0) === '#') return;
-    if(/\/$/.test(h)) a.setAttribute('href', h + 'index.html');
+    if(/\/(#.*)?$/.test(h)) a.setAttribute('href', h.replace(/\/(#.*)?$/, '/index.html$1'));
   });
 })();
