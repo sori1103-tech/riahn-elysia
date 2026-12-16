@@ -656,7 +656,9 @@ html.pf-open,html.pf-open body{overflow:hidden}
 .gallery-grid figcaption b{display:block;color:var(--ink);font-size:13.5px;font-weight:700;margin-bottom:2px}
 .gallery-grid figcaption a.by{display:table;margin-top:5px;font-size:12px;color:var(--accent-dark);text-decoration:none;border-bottom:1px solid var(--line)}
 .gallery-grid figcaption a.by:hover{color:var(--ink)}
-.card img.top,.service-intro img.top{object-position:50% 22%}
+/* 소리 원장 시술사진(세로 3:4)은 자르지 않고 전체를 보여 줌 */
+.service-intro img.top{aspect-ratio:3/4;object-fit:cover}
+.card-grid.cols-4 .card img{aspect-ratio:3/4;object-position:50% 25%}
 /* 디자이너별 시술 스타일 줄: 휴대폰은 옆으로 넘기기, 넓은 화면은 바둑판 */
 .style-strip{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 8px) / 2.2);gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
 .style-strip figure{margin:0;scroll-snap-align:start}
