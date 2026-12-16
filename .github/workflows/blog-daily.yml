@@ -1,0 +1,63 @@
+# 리안헤어 엘리시아점 블로그 — 매일 아침 미리 써 둔 글을 1개씩 공개
+# .github/blog/posts.json 에서 오늘 날짜 글을 찾아 블로그·sitemap·rss 를 갱신하고 올린다.
+name: 블로그 매일 새 글
+
+on:
+  schedule:
+    - cron: "5 0 * * *"   # 매일 09:05 (한국 시간)
+  workflow_dispatch:       # 깃허브 Actions 화면에서 직접 실행할 때
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blog-daily
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 오늘 글 게시
+        run: |
+          python .github/blog/blog.py
+          python .github/blog/blog.py --new > "$RUNNER_TEMP/new_urls.txt"
+          cat "$RUNNER_TEMP/new_urls.txt"
+
+      - name: 바뀐 내용 올리기
+        id: push
+        run: |
+          git add blog sitemap.xml rss.xml
+          if git diff --cached --quiet; then
+            echo "오늘 새 글 없음"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "블로그 새 글 $(TZ=Asia/Seoul date +%Y-%m-%d)"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: 검색엔진(Bing IndexNow)에 새 글 알리기
+        if: steps.push.outputs.changed == 'true'
+        run: |
+          sleep 120
+          python - <<'PY'
+          import json, os, urllib.request
+          K = "03ca363735ade241a483797321763804"
+          urls = [u.strip() for u in open(os.path.join(os.environ["RUNNER_TEMP"], "new_urls.txt"), encoding="utf-8") if u.strip()]
+          if urls:
+              body = json.dumps({"host": "riahn-elysia.kr", "key": K, "keyLocation": f"https://riahn-elysia.kr/{K}.txt", "urlList": urls}).encode()
+              req = urllib.request.Request("https://www.bing.com/indexnow", data=body, headers={"Content-Type": "application/json; charset=utf-8"})
+              try:
+                  print("IndexNow", urllib.request.urlopen(req, timeout=30).status, len(urls))
+              except Exception as e:
+                  print("IndexNow 실패(다음에 다시 시도):", e)
+          PY

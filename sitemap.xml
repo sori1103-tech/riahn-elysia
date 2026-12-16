@@ -368,4 +368,34 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://riahn-elysia.kr/zh/location/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-elysia.kr/location/"/>
   </url>
+  <!-- blog:start -->
+  <url>
+    <loc>https://riahn-elysia.kr/blog/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-elysia.kr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-elysia.kr/blog/"/>
+  </url>
+  <url>
+    <loc>https://riahn-elysia.kr/blog/mens-perm-styles/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-elysia.kr/blog/mens-perm-styles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-elysia.kr/blog/mens-perm-styles/"/>
+  </url>
+  <url>
+    <loc>https://riahn-elysia.kr/blog/layered-cut-vs-hush-cut/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-elysia.kr/blog/layered-cut-vs-hush-cut/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-elysia.kr/blog/layered-cut-vs-hush-cut/"/>
+  </url>
+  <url>
+    <loc>https://riahn-elysia.kr/blog/homaesil-hair-salon-checklist/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-elysia.kr/blog/homaesil-hair-salon-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-elysia.kr/blog/homaesil-hair-salon-checklist/"/>
+  </url>
+  <!-- blog:end -->
 </urlset>
