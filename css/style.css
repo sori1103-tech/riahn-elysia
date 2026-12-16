@@ -672,3 +672,6 @@ html.pf-open,html.pf-open body{overflow:hidden}
 .designer-notice{margin:0 0 22px;padding:12px 16px;background:var(--bg-card);border:1px solid var(--line-soft);border-left:3px solid var(--accent);font-size:14px;color:var(--ink)}
 .designer-styles-link{display:inline-block;margin-top:10px;margin-left:4px;font-size:13px;font-weight:700;color:var(--accent-dark);text-decoration:underline;text-underline-offset:3px}
 #sori-styles{scroll-margin-top:70px}
+.style-sub{margin:26px 0 12px;font-size:16px;font-weight:700;letter-spacing:.03em;color:var(--ink)}
+.style-sub:first-child{margin-top:0}
+.styles-sec{scroll-margin-top:70px}
