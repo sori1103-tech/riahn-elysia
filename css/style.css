@@ -724,3 +724,44 @@ html.pf-open,html.pf-open body{overflow:hidden}
 .post-faq{max-width:none}
 .post-note{margin-top:32px;font-size:13px;color:var(--ink-soft);text-align:center}
 .post-related{border-top:1px solid var(--line-soft)}
+/* ── 인재채용 (모집 안내·교육 과정·근무 혜택·사진 크게 보기) ── */
+.recruit-facts{list-style:none;max-width:760px;margin:0 auto 6px;text-align:center}
+.recruit-facts li{font-size:15px;color:var(--ink-soft);margin-bottom:4px}
+.recruit-path .card-body h3{font-size:18px}
+.recruit-photos{display:grid;grid-template-columns:1fr;gap:14px;max-width:960px;margin:22px auto 0}
+@media(min-width:720px){.recruit-photos{grid-template-columns:repeat(2,1fr);align-items:start}}
+.recruit-photo{margin:0;background:var(--bg-card);border:1px solid var(--line-soft)}
+.recruit-photo a{display:block;overflow:hidden}
+.recruit-photo img{width:100%;height:auto;transition:transform .35s}
+.recruit-photo a:hover img,.recruit-photo a:focus-visible img{transform:scale(1.02)}
+.recruit-photo figcaption{padding:9px 12px;font-size:13px;color:var(--ink-soft);text-align:center}
+.recruit-photo.wide{grid-column:1/-1}
+.recruit-photo-note{margin-top:10px;text-align:center;font-size:13px;color:var(--ink-soft)}
+.recruit-hours{max-width:760px;margin:0 auto 22px;background:var(--bg-card);border:1px solid var(--line-soft);padding:18px 22px}
+.recruit-hours-title{font-size:13px;letter-spacing:.12em;color:var(--accent-dark);font-weight:700;margin-bottom:8px}
+.recruit-hours ul{list-style:none}
+.recruit-hours li{display:flex;gap:14px;font-size:14.5px;padding:5px 0;border-top:1px solid var(--line-soft)}
+.recruit-hours li:first-child{border-top:0}
+.recruit-hours b{flex:0 0 64px;color:var(--ink)}
+.recruit-hours em{font-style:normal;font-size:12.5px;color:var(--accent-dark);margin-left:6px}
+.recruit-jobcards .card-body{padding:24px 22px}
+.recruit-job h3{font-size:19px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.recruit-badge{font-size:12px;font-weight:700;color:#fff;background:var(--accent-dark);padding:3px 10px;border-radius:999px;letter-spacing:.02em}
+.card-body p.recruit-job-lead{font-size:14px;color:var(--ink)}
+.card-body p.recruit-job-meta{font-size:13.5px}
+.recruit-pay{margin-top:16px}
+.recruit-pay caption{caption-side:top;text-align:left;font-size:13px;font-weight:700;color:var(--accent-dark);padding-bottom:6px}
+.recruit-pay td{font-size:14.5px}
+.card-body p.recruit-qual{margin-top:14px;padding-top:12px;border-top:1px solid var(--line-soft);font-size:14px;color:var(--ink)}
+.recruit-qual b{color:var(--accent-dark);margin-right:10px}
+.recruit-table td small{font-size:12px;color:var(--ink-soft);font-weight:500}
+.recruit-curri-lead{font-size:14.5px;color:var(--ink-soft);margin:0 0 14px}
+.recruit-perks{list-style:none;max-width:760px;margin:18px auto 0;display:grid;gap:8px}
+.recruit-perks li{background:var(--bg-card);border:1px solid var(--line-soft);padding:12px 16px 12px 36px;position:relative;font-size:14.5px}
+.recruit-perks li::before{content:"✓";position:absolute;left:14px;color:var(--accent);font-weight:700}
+@media(min-width:720px){.recruit-perks-grid{grid-template-columns:repeat(2,1fr)}}
+.recruit-sms{max-width:420px;margin:0 auto 20px;background:var(--bg-card);border:1px solid var(--line-soft);padding:16px 20px}
+.recruit-sms ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.recruit-sms li{font-size:13.5px;background:var(--bg);border:1px solid var(--line);padding:3px 10px;border-radius:999px}
+.recruit-contact .recruit-cta-btns{margin-top:12px;justify-content:flex-start}
+.recruit-apply{max-width:760px;margin:0 auto}
