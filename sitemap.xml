@@ -371,10 +371,17 @@
   <!-- blog:start -->
   <url>
     <loc>https://riahn-elysia.kr/blog/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-elysia.kr/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-elysia.kr/blog/"/>
+  </url>
+  <url>
+    <loc>https://riahn-elysia.kr/blog/elizabeth-perm-guide/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-elysia.kr/blog/elizabeth-perm-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-elysia.kr/blog/elizabeth-perm-guide/"/>
   </url>
   <url>
     <loc>https://riahn-elysia.kr/blog/perm-aftercare-first-3-days/</loc>
