@@ -371,10 +371,17 @@
   <!-- blog:start -->
   <url>
     <loc>https://riahn-elysia.kr/blog/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-elysia.kr/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-elysia.kr/blog/"/>
+  </url>
+  <url>
+    <loc>https://riahn-elysia.kr/blog/keep-hair-color-longer/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-elysia.kr/blog/keep-hair-color-longer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-elysia.kr/blog/keep-hair-color-longer/"/>
   </url>
   <url>
     <loc>https://riahn-elysia.kr/blog/volume-magic-guide/</loc>
