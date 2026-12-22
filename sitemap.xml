@@ -371,10 +371,17 @@
   <!-- blog:start -->
   <url>
     <loc>https://riahn-elysia.kr/blog/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-elysia.kr/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-elysia.kr/blog/"/>
+  </url>
+  <url>
+    <loc>https://riahn-elysia.kr/blog/jelly-perm-vs-hippie-perm/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-elysia.kr/blog/jelly-perm-vs-hippie-perm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-elysia.kr/blog/jelly-perm-vs-hippie-perm/"/>
   </url>
   <url>
     <loc>https://riahn-elysia.kr/blog/brown-hair-color-styles/</loc>
